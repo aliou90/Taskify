@@ -1,0 +1,10 @@
+body {
+    margin: 0;
+    padding: 0;
+  }
+  
+  /* Si vous souhaitez également enlever la bordure de la fenêtre du navigateur */
+  html, body {
+    border: none;
+  }
+  
